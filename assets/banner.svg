@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="loc-Th1chG4 — decrypting">
+  <title>loc-Th1chG4 — decrypting</title>
+  <style>
+    .bg { fill: #0c0a07; }
+    .grid { stroke: #2a2114; stroke-width: 1; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace; }
+    .layer { font-size: 62px; font-weight: 700; text-anchor: middle; opacity: 0; animation: cyc 12s infinite; }
+    .l0 { fill: #6b5a3a; animation-delay: 0s; font-size: 46px; }
+    .l1 { fill: #8a7448; animation-delay: 3s; }
+    .l2 { fill: #c29a4e; animation-delay: 6s; }
+    .l3 { fill: #f5b041; animation-delay: 9s; }
+    @keyframes cyc { 0% { opacity: 0; transform: translateY(8px); } 4% { opacity: 1; transform: translateY(0); }
+                     22% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
+    .tag { font-size: 18px; fill: #8c7a5c; text-anchor: middle; letter-spacing: 1px; }
+    .step { font-size: 15px; fill: #5c4d33; text-anchor: middle; animation: lit 12s infinite; }
+    .s0 { animation-delay: 0s; } .s1 { animation-delay: 3s; } .s2 { animation-delay: 6s; } .s3 { animation-delay: 9s; }
+    @keyframes lit { 0%, 24% { fill: #f5b041; } 25%, 100% { fill: #5c4d33; } }
+    .cursor { fill: #f5b041; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .key { fill: none; stroke: #f5b041; stroke-width: 3; }
+    @media (prefers-reduced-motion: reduce) { .layer, .step, .cursor { animation: none; } .l3 { opacity: 1; } }
+  </style>
+  <rect class="bg" width="1200" height="300" rx="18"/>
+  <g opacity=".55">
+    <path class="grid" d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200"/>
+    <path class="grid" d="M100 0V300M300 0V300M500 0V300M700 0V300M900 0V300M1100 0V300"/>
+  </g>
+  <g transform="translate(64 44)">
+    <circle class="key" cx="14" cy="14" r="11"/>
+    <path class="key" d="M25 14H56M44 14V24M52 14V21"/>
+  </g>
+  <text class="mono tag" x="600" y="66">ciphertext  ──▶  plaintext</text>
+  <g class="mono">
+    <text class="layer l0" x="600" y="168">6c 6f 63 2d 54 68 31 63 68 47 34</text>
+    <text class="layer l1" x="600" y="168">bG9jLVRoMWNoRzQ=</text>
+    <text class="layer l2" x="600" y="168">ybp-Gu1puT4</text>
+    <text class="layer l3" x="600" y="168">loc-Th1chG4</text>
+  </g>
+  <g class="mono">
+    <text class="step s0" x="360" y="226">hex</text>
+    <text class="step" x="440" y="226" fill="#3d3322">→</text>
+    <text class="step s1" x="530" y="226">base64</text>
+    <text class="step" x="620" y="226" fill="#3d3322">→</text>
+    <text class="step s2" x="700" y="226">rot13</text>
+    <text class="step" x="780" y="226" fill="#3d3322">→</text>
+    <text class="step s3" x="855" y="226">flag</text>
+  </g>
+  <text class="mono tag" x="600" y="272">crypto · ctf · breaking things, then explaining them<tspan class="cursor"> ▍</tspan></text>
+</svg>
