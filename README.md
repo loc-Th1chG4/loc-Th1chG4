@@ -18,18 +18,11 @@ learning : RSA → AES modes → PRNG → ECC → lattices
 -----END PUBLIC PROFILE-----
 ```
 
-### `>>> attacks.status()`
+### `>>> lab.run()`
 
-| Họ | Đòn | Trạng thái |
-|---|---|---|
-| Encoding | base64 · hex · rot13 · nhiều lớp | 🟢 dùng ngon |
-| XOR | key 1 byte · key lặp · key reuse | 🟡 đang học |
-| RSA | e nhỏ · Fermat · common factor · CRT | 🟡 đang học |
-| AES | ECB byte-at-a-time · CBC bit flip · padding oracle | 🔴 sắp tới |
-| PRNG | MT19937 clone · LCG | 🔴 sắp tới |
-| ECC / Lattice | ECDSA nonce reuse · LLL | 🔴 sắp tới |
-
-<sub>🟢 tự giải được · 🟡 đang học · 🔴 sắp học</sub>
+<div align="center">
+  <img src="assets/lab.svg" width="100%" alt="RSA cube root attack and elliptic curve point addition, animated" />
+</div>
 
 ### `>>> open("writeups/").read()`
 
